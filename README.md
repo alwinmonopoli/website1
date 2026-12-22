@@ -25,11 +25,12 @@ Open daarna `http://localhost:8000` in uw browser.
 - Navigatie en interactie: `assets/js/main.js`.
 - Teksten en pagina's: de HTML-bestanden in de root.
 - Logo, favicon en afbeeldingen: `assets/images`.
-- Vervang de voorbeeldteksten en `hello@example.com` door uw eigen gegevens.
+- De contactpagina bevat de gegevens van Alwin Monopoli, Jeroen Weesie en P.A.M. Bakkum.
+- Vervang de overige voorbeeldteksten wanneer nodig.
 
 ## Contactformulier
 
-Het formulier opent het e-mailprogramma van de bezoeker met een vooraf ingevuld bericht. Voor automatische verzending kunt u een formulieren-service of backend koppelen en het `action`-attribuut en de JavaScript in `assets/js/main.js` aanpassen.
+Het formulier opent het e-mailprogramma van de bezoeker met een bericht aan Alwin Monopoli. Voor automatische verzending kunt u een formulieren-service of backend koppelen en het `action`-attribuut en de JavaScript in `assets/js/main.js` aanpassen.
 
 ## Publiceren
 

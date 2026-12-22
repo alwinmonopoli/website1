@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Monopoli helpt bedrijven met digitale strategie, webdesign en ontwikkeling.">
+    <title>Monopoli | Digitale oplossingen voor uw bedrijf</title>
+    <style>
+      :root {
+        color-scheme: light;
+        font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        color: #17211b;
+        background: #f7f8f4;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        line-height: 1.6;
+      }
+
+      a {
+        color: inherit;
+      }
+
+      .site-header,
+      main,
+      footer {
+        width: min(1120px, calc(100% - 40px));
+        margin-inline: auto;
+      }
+
+      .site-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 24px;
+        padding-block: 24px;
+      }
+
+      .logo {
+        font-size: 1.35rem;
+        font-weight: 800;
+        text-decoration: none;
+      }
+
+      .logo span,
+      h1 em {
+        color: #357a55;
+      }
+
+      nav {
+        display: flex;
+        gap: 24px;
+      }
+
+      nav a {
+        text-decoration: none;
+      }
+
+      .hero {
+        padding: 88px 0;
+      }
+
+      .eyebrow {
+        color: #357a55;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.12em;
+      }
+
+      h1 {
+        max-width: 850px;
+        margin: 0;
+        font-size: clamp(2.5rem, 7vw, 5.5rem);
+        line-height: 1.05;
+        letter-spacing: -0.05em;
+      }
+
+      .hero p:not(.eyebrow) {
+        max-width: 620px;
+        font-size: 1.2rem;
+      }
+
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 16px;
+        margin-top: 32px;
+      }
+
+      .button {
+        display: inline-block;
+        padding: 12px 20px;
+        border-radius: 999px;
+        color: #fff;
+        background: #17211b;
+        text-decoration: none;
+      }
+
+      .services {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 20px;
+        padding-bottom: 80px;
+      }
+
+      .services article,
+      .contact {
+        padding: 28px;
+        border: 1px solid #dfe4dc;
+        border-radius: 20px;
+        background: #fff;
+      }
+
+      .contact {
+        margin-bottom: 80px;
+      }
+
+      footer {
+        padding-block: 24px;
+        border-top: 1px solid #dfe4dc;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="logo" href="index.html">Monopoli<span>.</span></a>
+      <nav aria-label="Hoofdnavigatie">
+        <a href="#diensten">Diensten</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+    <main>
+      <section class="hero">
+        <p class="eyebrow">Digitale partner</p>
+        <h1>Wij maken uw volgende stap <em>digitaal</em> mogelijk.</h1>
+        <p>Monopoli helpt ambitieus bedrijven met strategie, design en technologie die echt werken.</p>
+        <div class="actions">
+          <a class="button" href="#contact">Plan een gesprek</a>
+          <a href="#diensten">Bekijk onze diensten</a>
+        </div>
+      </section>
+      <section id="diensten" aria-labelledby="diensten-title">
+        <h2 id="diensten-title">Wat wij doen</h2>
+        <div class="services">
+          <article>
+            <h3>Strategie</h3>
+            <p>Een heldere digitale route van ambitie naar uitvoering.</p>
+          </article>
+          <article>
+            <h3>Design</h3>
+            <p>Toegankelijke websites en identiteiten die aansluiten bij uw merk.</p>
+          </article>
+          <article>
+            <h3>Development</h3>
+            <p>Snel, onderhoudbaar en schaalbaar gebouwd voor de lange termijn.</p>
+          </article>
+        </div>
+      </section>
+      <section class="contact" id="contact" aria-labelledby="contact-title">
+        <h2 id="contact-title">Laten we kennismaken</h2>
+        <p>Vertel ons waar uw bedrijf naartoe wil. Wij denken graag mee.</p>
+        <a href="mailto:hello@example.com">hello@example.com</a>
+      </section>
+    </main>
+    <footer>
+      <small>© Monopoli. Alle rechten voorbehouden.</small>
+    </footer>
+  </body>
+</html>

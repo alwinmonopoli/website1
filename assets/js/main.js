@@ -63,7 +63,7 @@ if (contactForm) {
     ].join('\n');
     const status = contactForm.querySelector('[data-form-status]');
 
-    window.location.href = `mailto:hello@example.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    window.location.href = `mailto:alwinmonopoli@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 
     if (status) {
       status.textContent = 'Uw e-mailprogramma wordt geopend met een vooraf ingevuld bericht.';

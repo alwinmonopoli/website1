@@ -136,9 +136,22 @@ p:last-child {
   text-decoration: none;
 }
 
-.logo span,
 .accent {
   color: var(--primary);
+}
+
+.logo-image {
+  display: inline-flex;
+  align-items: center;
+}
+
+.logo-image img {
+  width: 150px;
+  height: auto;
+}
+
+.footer-logo img {
+  width: 180px;
 }
 
 .section-action {

@@ -1,6 +1,6 @@
-# Monopoli website
+# 3maat website
 
-Een statische, responsive bedrijfswebsite gebouwd met HTML, CSS en JavaScript. Er is geen build-stap of externe dependency nodig.
+Een statische, responsive website voor 3maat, gebouwd met HTML, CSS en JavaScript. Er is geen build-stap of externe dependency nodig.
 
 ## Pagina's
 
@@ -24,8 +24,8 @@ Open daarna `http://localhost:8000` in uw browser.
 - Huisstijl en layout: `assets/css/styles.css`.
 - Navigatie en interactie: `assets/js/main.js`.
 - Teksten en pagina's: de HTML-bestanden in de root.
-- Afbeeldingen en favicon: `assets/images`.
-- Vervang `Monopoli`, de voorbeeldteksten en `hello@example.com` door uw eigen gegevens.
+- Logo, favicon en afbeeldingen: `assets/images`.
+- Vervang de voorbeeldteksten en `hello@example.com` door uw eigen gegevens.
 
 ## Contactformulier
 
